@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FicheRévision - Transformez vos leçons en fiches interactives</title>
+    <meta name="description" content="Générez automatiquement des fiches de révision complètes avec IA à partir de vos cours et photos">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes pulse {
+            0%, 100% { opacity: 0.2; }
+            50% { opacity: 0.15; }
+        }
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float { animation: float 3s ease-in-out infinite; }
+        .animate-pulse-custom { animation: pulse 3s ease-in-out infinite; }
+        .animate-bounce-custom { animation: bounce 2s ease-in-out infinite; }
+        
+        .gradient-text {
+            background: linear-gradient(135deg, #9333ea 0%, #ec4899 50%, #eab308 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-purple-50 via-pink-50 to-yellow-50">
+    
+    <!-- Navigation -->
+    <nav class="bg-white/80 backdrop-blur-sm border-b-4 border-purple-200 sticky top-0 z-50 shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-3">
+                    <span class="text-4xl">📚</span>
+                    <span class="text-3xl font-black gradient-text">FicheRévision</span>
+                </div>
+                <div class="hidden md:flex gap-8 items-center">
+                    <a href="#features" class="text-gray-700 hover:text-purple-600 font-semibold transition">Fonctionnalités</a>
+                    <a href="#how-it-works" class="text-gray-700 hover:text-purple-600 font-semibold transition">Comment ça marche</a>
+                    <a href="#app" class="bg-gradient-to-r from-purple-600 to-pink-600 text-white px-6 py-3 rounded-full font-bold shadow-lg hover:shadow-xl transform hover:scale-105 transition">
+                        Essayer gratuitement 🚀
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden py-20">
+        <!-- Decorative elements -->
+        <div class="absolute top-10 left-10 text-6xl opacity-10 animate-float">📚</div>
+        <div class="absolute top-32 right-20 text-5xl opacity-10 animate-bounce-custom">✏️</div>
+        <div class="absolute bottom-20 left-20 text-7xl opacity-10">🎓</div>
+        <div class="absolute top-1/2 right-10 text-6xl opacity-10">📝</div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center">
+                <div class="inline-block mb-6">
+                    <div class="flex items-center gap-3 bg-purple-100 px-6 py-3 rounded-full border-2 border-purple-300">
+                        <span class="text-2xl">✨</span>
+                        <span class="text-purple-700 font-bold">Propulsé par l'Intelligence Artificielle</span>
+                    </div>
+                </div>
+                
+                <h1 class="text-6xl md:text-7xl font-black mb-6">
+                    <span class="gradient-text">Révisez plus intelligemment,</span>
+                    <br />
+                    <span class="text-gray-800">pas plus longtemps</span>
+                </h1>
+                
+                <p class="text-2xl text-gray-700 mb-12 max-w-3xl mx-auto leading-relaxed">
+                    Transformez vos cours en fiches de révision complètes et interactives en quelques secondes grâce à l'IA 🤖
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                    <a href="#app" class="bg-gradient-to-r from-purple-600 via-pink-600 to-yellow-500 text-white px-10 py-5 rounded-2xl font-bold text-xl shadow-2xl hover:shadow-3xl transform hover:scale-105 transition flex items-center gap-3">
+                        <span>Commencer maintenant</span>
+                        <span class="text-2xl">🚀</span>
+                    </a>
+                    <a href="#demo" class="bg-white text-purple-600 px-10 py-5 rounded-2xl font-bold text-xl shadow-xl hover:shadow-2xl transform hover:scale-105 transition border-4 border-purple-200 flex items-center gap-3">
+                        <span>Voir une démo</span>
+                        <span class="text-2xl">👀</span>
+                    </a>
+                </div>
+                
+                <div class="mt-12 flex justify-center gap-8 text-gray-600">
+                    <div class="flex items-center gap-2">
+                        <span class="text-green-500 text-2xl">✓</span>
+                        <span class="font-semibold">100% Gratuit</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-green-500 text-2xl">✓</span>
+                        <span class="font-semibold">Sans inscription</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <span class="text-green-500 text-2xl">✓</span>
+                        <span class="font-semibold">Résultats instantanés</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-white/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black gradient-text mb-4">Fonctionnalités puissantes</h2>
+                <p class="text-xl text-gray-600">Tout ce dont vous avez besoin pour réussir vos révisions</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-purple-200 hover:scale-105 transition transform">
+                    <div class="text-6xl mb-4">🧠</div>
+                    <h3 class="text-2xl font-bold text-purple-700 mb-3">IA Avancée</h3>
+                    <p class="text-gray-600 text-lg">Notre IA analyse en profondeur vos cours pour extraire l'essentiel et créer des fiches complètes</p>
+                </div>
+                
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-pink-200 hover:scale-105 transition transform">
+                    <div class="text-6xl mb-4">📸</div>
+                    <h3 class="text-2xl font-bold text-pink-700 mb-3">Import de Photos</h3>
+                    <p class="text-gray-600 text-lg">Prenez en photo vos cahiers, tableaux ou livres - l'IA extrait automatiquement le contenu</p>
+                </div>
+                
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-yellow-200 hover:scale-105 transition transform">
+                    <div class="text-6xl mb-4">📋</div>
+                    <h3 class="text-2xl font-bold text-yellow-700 mb-3">Fiches Complètes</h3>
+                    <p class="text-gray-600 text-lg">Résumés, concepts clés, astuces mnémotechniques, exemples pratiques et bien plus</p>
+                </div>
+                
+                <!-- Feature 4 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-green-200 hover:scale-105 transition transform">
+                    <div class="text-6xl mb-4">❓</div>
+                    <h3 class="text-2xl font-bold text-green-700 mb-3">Quiz Interactifs</h3>
+                    <p class="text-gray-600 text-lg">8 questions de différents niveaux pour tester votre compréhension immédiatement</p>
+                </div>
+                
+                <!-- Feature 5 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-blue-200 hover:scale-105 transition transform">
+                    <div class="text-6xl mb-4">🎯</div>
+                    <h3 class="text-2xl font-bold text-blue-700 mb-3">Points Essentiels</h3>
+                    <p class="text-gray-600 text-lg">Identifie automatiquement les informations cruciales à retenir absolument</p>
+                </div>
+                
+                <!-- Feature 6 -->
+                <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-indigo-200 hover:scale-105 transition transform">
+                    <div class="text-6xl mb-4">⚡</div>
+                    <h3 class="text-2xl font-bold text-indigo-700 mb-3">Ultra Rapide</h3>
+                    <p class="text-gray-600 text-lg">Générez une fiche complète en moins de 30 secondes chrono</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works" class="py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-black gradient-text mb-4">Comment ça marche ?</h2>
+                <p class="text-xl text-gray-600">3 étapes simples pour des révisions efficaces</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-12">
+                <!-- Step 1 -->
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-purple-500 to-pink-500 text-white w-20 h-20 rounded-full flex items-center justify-center text-3xl font-black mx-auto mb-6 shadow-2xl">
+                        1
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-purple-200">
+                        <div class="text-6xl mb-4">📝</div>
+                        <h3 class="text-2xl font-bold text-purple-700 mb-3">Saisissez ou Importez</h3>
+                        <p class="text-gray-600 text-lg">Tapez votre leçon ou importez des photos de vos cours</p>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-pink-500 to-yellow-500 text-white w-20 h-20 rounded-full flex items-center justify-center text-3xl font-black mx-auto mb-6 shadow-2xl">
+                        2
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-pink-200">
+                        <div class="text-6xl mb-4">🤖</div>
+                        <h3 class="text-2xl font-bold text-pink-700 mb-3">L'IA Analyse</h3>
+                        <p class="text-gray-600 text-lg">Notre intelligence artificielle traite et structure votre contenu</p>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-yellow-500 to-green-500 text-white w-20 h-20 rounded-full flex items-center justify-center text-3xl font-black mx-auto mb-6 shadow-2xl">
+                        3
+                    </div>
+                    <div class="bg-white rounded-3xl p-8 shadow-xl border-4 border-yellow-200">
+                        <div class="text-6xl mb-4">🎓</div>
+                        <h3 class="text-2xl font-bold text-yellow-700 mb-3">Révisez !</h3>
+                        <p class="text-gray-600 text-lg">Consultez votre fiche complète et testez-vous avec les quiz</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-purple-600 via-pink-600 to-yellow-500 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-10 left-10 text-9xl">📚</div>
+            <div class="absolute bottom-10 right-10 text-9xl">🎓</div>
+            <div class="absolute top-1/2 left-1/2 text-9xl transform -translate-x-1/2 -translate-y-1/2">✨</div>
+        </div>
+        
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <h2 class="text-5xl md:text-6xl font-black text-white mb-6">
+                Prêt à révolutionner vos révisions ? 🚀
+            </h2>
+            <p class="text-2xl text-white/90 mb-10">
+                Rejoignez des milliers d'étudiants qui réussissent grâce à FicheRévision
+            </p>
+            <a href="#app" class="inline-block bg-white text-purple-600 px-12 py-6 rounded-2xl font-bold text-2xl shadow-2xl hover:shadow-3xl transform hover:scale-110 transition">
+                Commencer maintenant - C'est gratuit ! 🎉
+            </a>
+        </div>
+    </section>
+
+    <!-- App Section -->
+    <section id="app" class="py-20 bg-white/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <h2 class="text-5xl font-black gradient-text mb-4">Essayez maintenant !</h2>
+                <p class="text-xl text-gray-600">Créez votre première fiche de révision en quelques secondes</p>
+            </div>
+            
+            <!-- Placeholder for the actual app -->
+            <div class="bg-white rounded-3xl shadow-2xl border-4 border-purple-200 p-8">
+                <div class="text-center py-20">
+                    <div class="text-8xl mb-6">🚀</div>
+                    <h3 class="text-3xl font-bold text-gray-800 mb-4">L'application se chargera ici</h3>
+                    <p class="text-xl text-gray-600 mb-8">Intégrez le code React de l'application FicheRévision à cet endroit</p>
+                    <div class="bg-purple-100 border-4 border-purple-300 rounded-2xl p-6 max-w-2xl mx-auto">
+                        <p class="text-left text-gray-700 font-mono text-sm">
+                            &lt;!-- Insérez ici le code React de l'application --&gt;<br/>
+                            &lt;div id="app-root"&gt;&lt;/div&gt;<br/>
+                            &lt;script&gt;...&lt;/script&gt;
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gradient-to-br from-purple-900 to-pink-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="text-4xl">📚</span>
+                        <span class="text-2xl font-black">FicheRévision</span>
+                    </div>
+                    <p class="text-purple-200">
+                        Transformez vos leçons en fiches de révision complètes avec l'intelligence artificielle.
+                    </p>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Navigation</h3>
+                    <ul class="space-y-2 text-purple-200">
+                        <li><a href="#features" class="hover:text-white transition">Fonctionnalités</a></li>
+                        <li><a href="#how-it-works" class="hover:text-white transition">Comment ça marche</a></li>
+                        <li><a href="#app" class="hover:text-white transition">Application</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Contact</h3>
+                    <p class="text-purple-200 mb-2">Des questions ? Contactez-nous !</p>
+                    <a href="mailto:contact@ficherevision.com" class="text-yellow-300 hover:text-yellow-200 transition font-semibold">
+                        contact@ficherevision.com
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-purple-700 pt-8 text-center">
+                <p class="text-purple-200 flex items-center justify-center gap-2 flex-wrap">
+                    <span className="text-2xl">✨</span>
+                    Créé avec passion par
+                    <span class="font-bold text-yellow-300">Avy Mrejen</span>
+                    <span className="text-2xl">✨</span>
+                </p>
+                <p class="text-purple-300 mt-2">© 2026 FicheRévision. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Smooth scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
